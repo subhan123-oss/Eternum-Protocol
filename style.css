@@ -1,0 +1,21 @@
+:root{
+  --bg:#071022;
+  --card:#0e1a2b;
+  --accent:#00ffd5;
+  --muted:#98a2b3;
+  --white:#eaf6ff;
+}
+*{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif;}
+body{margin:0;background:linear-gradient(180deg,#071022 0%, #091834 100%);color:var(--white)}
+.hero{padding:48px 20px;text-align:center}
+.logo{width:96px;height:96px}
+.hero h1{margin:8px 0 6px;font-size:36px}
+.tag{color:var(--muted);max-width:780px;margin:0 auto 18px}
+.buttons{display:flex;gap:12px;justify-content:center}
+.btn{background:var(--accent);color:#022;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700}
+.btn.secondary{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,0.08)}
+.content{max-width:1000px;margin:32px auto;padding:0 20px}
+section{margin-bottom:26px}
+.card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.5)}
+pre.code{background:#001022;padding:12px;border-radius:8px;color:var(--muted);overflow:auto}
+footer{text-align:center;padding:20px;color:var(--muted);font-size:13px}
